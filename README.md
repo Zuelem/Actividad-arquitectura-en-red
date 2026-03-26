@@ -1,5 +1,5 @@
 # Actividad-1-Arquitectura-de-Red
-Trabajo en equipo desarrollado con Zuelem Chañillao, Natalia Medel, Sary Viafara y Alexander Hass
+Trabajo en equipo desarrollado por Zuelem Chañillao, Cristian Díaz, Natalia Medel, Sary Viafara y Alexander Hass
 
 # Modelo OSI, IP Subred, DNS  
 
